@@ -1,0 +1,127 @@
+.app {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin: 30px auto;
+}
+
+.app h1 {
+    font-size: 36px;
+    letter-spacing: 4px;
+    margin-bottom: 8px;
+}
+
+.app p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.game-board {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    margin: 30px auto;
+}
+
+.row {
+    display: flex;
+    gap: 5px;
+}
+
+.tile {
+    width: 52px;
+    height: 52px;
+    border: 2px solid #d3d6da;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+.correct {
+    background-color: #6aaa64;
+    border-color: #6aaa64;
+    color: white;
+}
+
+.present {
+    background-color: #c9b458;
+    border-color: #c9b458;
+    color: white;
+}
+
+.absent {
+    background-color: #787c7e;
+    border-color: #787c7e;
+    color: white;
+}
+
+.keyboard {
+    max-width: 500px;
+    margin: 35px auto;
+}
+
+.key-row {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+
+.key-row button {
+    border: none;
+    border-radius: 4px;
+    background-color: #d3d6da;
+    padding: 15px 10px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: default;
+}
+
+.key-row .wide-key {
+    padding-left: 13px;
+    padding-right: 13px;
+}
+
+.key-row button.correct { background-color: #6aaa64; color: white; }
+.key-row button.present { background-color: #c9b458; color: white; }
+.key-row button.absent  { background-color: #787c7e; color: white; }
+
+.message {
+    height: 24px;
+    margin-top: -15px;
+    color: #c0392b;
+    font-weight: bold;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal {
+    background: white;
+    padding: 24px 40px;
+    border-radius: 8px;
+}
+
+.modal p {
+    margin: 10px 0 20px;
+}
+
+.modal button {
+    background-color: #6aaa64;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
